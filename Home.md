@@ -11,13 +11,14 @@ Pracenje svih aktivnosti je realizovano preko LogEntries tabele u bazi.
 Uradjen je i upload fajlova koji se smesteni u foldere users i products u zavisnosti od unosa.
 
 Funkcionalnost:
-Users 
+1. Users 
 * mogucnost registracije neautorizovanog korisnika
 * mogucnost prikaza svih korisnika uz pretragu po Keyword-u, recenzijama, broju porudzbina
 * mogucnost prikaza jednog korisnika po ID-u
 * brisanje korisnika
 * azuriranje korisnika(obavezno ime i prezime, opciono username,lozinka i slika)
-Brands - mogucnost prikaza svih brandova
+2. Brands
+ - mogucnost prikaza svih brandova
        - mogucnost prikaza jednog brenda po ID-u
        - dodavanje novog branda uz validaciju
        - azuriranje imena brenda
