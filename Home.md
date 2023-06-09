@@ -3,7 +3,7 @@
 
 Baza koja predstavlja prodavnicu patika sa porudzbinama. Omoguceno je ostavljenje komentara(recenzija) na svakom proizvodu. 
 
-Vecina funkcionalnosti je dozvoljena samo autorizovanim korisnicima, dok je neautorizovanim korisnicima dozvoljeno samo pregledanje proizvoda, brendova i registracija.
+Vecina funkcionalnosti je dozvoljena samo autorizovanim korisnicima, dok je neautorizovanim korisnicima dozvoljeno samo pregledanje proizvoda i registracija.
 
 Popunjavanje baze podataka je realizovan pomocu DatabaseController-a koriscenjem metoda POST. 
 Realizovana je paginacija prilikom listanja porudzbina, a prilikom registracije i porucivanja se salje potvrdni mejl.
