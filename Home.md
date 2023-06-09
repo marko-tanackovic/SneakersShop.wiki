@@ -12,44 +12,44 @@ Uradjen je i upload fajlova koji se smesteni u foldere users i products u zavisn
 
 Funkcionalnost:
 1. Users 
-* mogucnost registracije neautorizovanog korisnika uz slanje mejla koje ne radi
-* mogucnost prikaza svih korisnika uz pretragu po Keyword-u, recenzijama, broju porudzbina
-* mogucnost prikaza jednog korisnika po ID-u
+* registracije neautorizovanog korisnika uz slanje mejla koje ne radi
+* prikaz svih korisnika uz pretragu po Keyword-u, recenzijama, broju porudzbina
+* prikaz jednog korisnika po ID-u
 * brisanje korisnika
 * azuriranje korisnika(obavezno ime i prezime, opciono username,lozinka i slika)
 2. Brands
-* mogucnost prikaza svih brandova
-* mogucnost prikaza jednog brenda po ID-u
+* prikaz svih brandova
+* prikaz jednog brenda po ID-u
 * dodavanje novog branda uz validaciju
 * azuriranje imena brenda
 * brisanje brenda
 3. Colors  
-* mogucnost prikaza svih boja
-* mogucnost prikaza jedne boja po ID-u
+* prikaz svih boja
+* prikaz jedne boja po ID-u
 * dodavanje nove boje uz validaciju
 * azuriranje imena boje
 * brisanje boje
 4. SizeCategories 
-* mogucnost prikaza svih kategorija
-* mogucnost prikaza jedne kategorije po ID-u
+* prikaz svih kategorija
+* prikaz jedne kategorije po ID-u
 * dodavanje nove kategorije uz validaciju
 * azuriranje imena kategorije
 * brisanje kategorije
 5. Sizes 
-* mogucnost prikaza svih velicina
-* mogucnost prikaza jedne velicine po ID-u
+* prikaz svih velicina
+* prikaz jedne velicine po ID-u
 * dodavanje nove velicine uz validaciju(u istoj kategoriji ne mogu dva ista broja)
 * azuriranje velicine
 * brisanje velicine
 6. Cities
-* mogucnost prikaza svih gradova
-* mogucnost prikaza jednog grada po ID-u
+* prikaz svih gradova
+* prikaz jednog grada po ID-u
 * dodavanje novog grada uz validaciju
 * azuriranje grada
 * brisanje grada
 7. Stores
-* mogucnost prikaza svih prodavnica uz pretragu po imenu
-* mogucnost prikaza jedne prodavnice po ID-u
+* prikaz svih prodavnica uz pretragu po imenu
+* prikaz jedne prodavnice po ID-u
 * dodavanje nove prodavnice uz validaciju(ne mogu dve prodavnice u istom gradu na istoj adresi)
 * azuriranje prodavnice
 * brisanje prodavnice
