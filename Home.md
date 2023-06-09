@@ -5,7 +5,7 @@ Baza koja predstavlja prodavnicu patika sa porudzbinama. Omoguceno je ostavljenj
 
 Vecina funkcionalnosti je dozvoljena samo autorizovanim korisnicima, dok je neautorizovanim korisnicima dozvoljeno samo pregledanje proizvoda i registracija.
 
-Popunjavanje baze podataka je realizovan pomocu DatabaseController-a koriscenjem metoda POST. 
+Popunjavanje baze podataka je realizovano pomocu DatabaseController-a koriscenjem metoda POST. 
 Realizovana je paginacija prilikom listanja porudzbina, a prilikom registracije i porucivanja se salje potvrdni mejl.
 Pracenje svih aktivnosti je realizovano preko LogEntries tabele u bazi.
 Uradjen je i upload fajlova koji se smesteni u foldere users i products u zavisnosti od unosa.
