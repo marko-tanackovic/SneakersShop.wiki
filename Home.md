@@ -18,7 +18,7 @@ Funkcionalnost:
 * brisanje korisnika
 * azuriranje korisnika(obavezno ime i prezime, opciono username,lozinka i slika)
 2. Brands
-* prikaz svih brandova
+* prikaz svih brendova
 * prikaz jednog brenda po ID-u
 * dodavanje novog branda uz validaciju
 * azuriranje imena brenda
